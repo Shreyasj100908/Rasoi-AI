@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/rasoiai_logo_192.png" alt="RasoiAI logo" width="120">
+  <img src="C:\Users\shard\Downloads\rasoiai_logo_square_original.png" alt="RasoiAI logo" width="120">
 </p>
 
 # RasoiAI
@@ -11,8 +11,7 @@ Problem statement: Open Innovation: Real-World Voice AI with Google Gemini
 
 | | |
 |---|---|
-| **Live app** | [Cloud Run URL] |
-| **Demo video** | [video link] |
+| **Live app** | rasoiai.ai.studio |
 | **Team** | Shreyas Joshi, Shardul Raut, Shreyas Kuvalekar |
 
 ## The problem
