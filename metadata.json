@@ -1,0 +1,6 @@
+{
+  "name": "RasoiAI",
+  "description": "RasoiAI — Personalized Step-by-Step Kitchen Assistant that turns any YouTube cooking video or recipe notes into an interactive, multilingual, hands-free kitchen studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
