@@ -79,4 +79,4 @@ Never commit your API key. Rotate it after the event.
 Future work, not in this version: combining several videos into one meal plan, a shopping list, and more regional languages.
 
 ## Hackathon note
-This prototype was built during the Build with Gemini: Pune Metro Edition build window on 5 December 2026. [Edit this line to match the official rules and your actual timeline.]
+This prototype was built during the Build with Gemini: Pune Metro Edition build window on 5 December 2026.
