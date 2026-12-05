@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="C:\Users\shard\Downloads\rasoiai_logo_square_original.png" alt="RasoiAI logo" width="120">
-</p>
+
 
 # RasoiAI
 
